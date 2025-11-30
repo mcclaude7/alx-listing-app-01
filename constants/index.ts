@@ -33,6 +33,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image1.jpg",
     discount: "",
+    description: undefined
   },
   {
     name: "Mountain Escape Chalet",
@@ -51,6 +52,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image2.jpg",
     discount: "30",
+    description: undefined
   },
   {
     name: "Cozy Desert Retreat",
@@ -69,6 +71,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image3.jpg",
     discount: "",
+    description: undefined
   },
   {
     name: "City Lights Penthouse",
@@ -87,6 +90,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image4.jpg",
     discount: "15",
+    description: undefined
   },
   {
     name: "Riverside Cabin",
@@ -105,6 +109,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image5.jpg",
     discount: "20",
+    description: undefined
   },
   {
     name: "Modern Beachfront Villa",
@@ -123,6 +128,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image6.jpg",
     discount: "",
+    description: undefined
   },
   {
     name: "Lakeside Chalet",
@@ -141,6 +147,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image7.jpg",
     discount: "10",
+    description: undefined
   },
   {
     name: "Tropical Garden Villa",
@@ -159,6 +166,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image8.jpg",
     discount: "25",
+    description: undefined
   },
   {
     name: "Urban Loft",
@@ -177,6 +185,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image9.jpg",
     discount: "",
+    description: undefined
   },
   {
     name: "Secluded Forest Cabin",
@@ -195,6 +204,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image10.jpg",
     discount: "40",
+    description: undefined
   },
   {
     name: "Cliffside Villa",
@@ -213,6 +223,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image11.jpg",
     discount: "50",
+    description: undefined
   },
   {
     name: "Coastal Escape Villa",
@@ -231,6 +242,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image12.jpg",
     discount: "",
+    description: undefined
   },
   {
     name: "Historical Villa",
@@ -249,6 +261,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image13.jpg",
     discount: "35",
+    description: undefined
   },
   {
     name: "Downtown Apartment",
@@ -267,6 +280,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image14.jpg",
     discount: "",
+    description: undefined
   },
   {
     name: "Luxury Safari Lodge",
@@ -285,6 +299,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image15.jpg",
     discount: "20",
+    description: undefined
   },
   {
     name: "Countryside Cottage",
@@ -303,6 +318,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image16.jpg",
     discount: "25",
+    description: undefined
   },
   {
     name: "Riverfront Mansion",
@@ -321,6 +337,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image17.jpg",
     discount: "30",
+    description: undefined
   },
   {
     name: "Ski Chalet",
@@ -339,6 +356,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image18.jpg",
     discount: "",
+    description: undefined
   },
   {
     name: "Island Paradise Villa",
@@ -357,6 +375,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image19.jpg",
     discount: "60",
+    description: undefined
   },
   {
     name: "Clifftop Retreat",
@@ -375,6 +394,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     },
     image: "https://example.com/image20.jpg",
     discount: "",
+    description: undefined
   }
 ];
 

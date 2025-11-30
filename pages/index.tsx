@@ -1,45 +1,9 @@
-
-// import Card from "@/components/common/Card";
-// import Button from "@/components/common/Button";
-// import { ASSETS } from "../constants";
-// import Header from "@/components/layout/Header";
-// import Footer from "@/components/layout/Footer";
-// import Pill from "@/components/ui/Pill";
-
-// const FILTERS = [
-//   "Top Villa",
-//   "Self Checkin",
-//   "Beachfront",
-//   "Pool",
-//   "Pet Friendly",
-//   "Mountain View",
-// ];
-
-
-// export default function Home() {
-//   return (
-//     <div className="min-h-screen bg-gray-50 p-8">
-
-//       {/* <Header /> */}
-//       <main className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-//         <Card imageSrc={ASSETS.images.house1} title="Maison Moderne" />
-//         <Card imageSrc={ASSETS.images.house2} title="Villa avec Piscine" />
-//         <Card imageSrc={ASSETS.images.house3} title="Appartement Chic" />
-//       </main>
-
-//       <div className="mt-8 flex justify-center">
-//         <Button label="Voir Plus" onClick={() => alert("Chargement des propriétés...")} />
-//       </div>
-//       {/* <Footer /> */}
-//     </div>
-//   );
-// };
-
 // pages/index.tsx
 import React, { useMemo, useState } from "react";
 import { PROPERTYLISTINGSAMPLE, BACKGROUND_IMAGE } from "@/constants";
 import type { PropertyProps } from "@/interfaces";
 import Pill from "@/components/ui/Pill";
+import Link from "next/link";
 
 const FILTERS = [
   "Top Villa",
@@ -142,7 +106,10 @@ export default function Home() {
                     <div className="text-lg font-bold">${p.price}</div>
                     {p.discount && <div className="text-sm text-green-600">{p.discount}% off</div>}
                   </div>
-                  <button className="bg-indigo-600 text-white px-3 py-1 rounded-md">View</button>
+
+                  <Link href={`/property/${p.name}`}className="bg-indigo-600 text-white px-3 py-1 rounded-md">
+                    <button className="bg-indigo-600 text-white px-3 py-1 rounded-md">View</button>
+                  </Link>
                 </div>
               </div>
             </article>
@@ -153,4 +120,4 @@ export default function Home() {
       </section>
     </div>
   );
-}
+};
